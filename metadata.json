@@ -1,0 +1,5 @@
+{
+  "name": "实证研究 AI 统计助教",
+  "description": "基于 Python FastAPI 和 Grok API 的实证研究统计助教 MVP",
+  "requestFramePermissions": []
+}

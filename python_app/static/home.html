@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 统计助教 - 商业落地页</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col text-gray-800">
+
+    <!-- 全局吸顶导航栏 -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2 text-xl font-bold text-gray-900">
+                <span class="text-blue-600 text-2xl">Σ</span> AI 统计导师
+            </a>
+            <a href="/app" class="px-4 py-2 bg-gray-900 text-white text-sm font-semibold rounded-full hover:bg-blue-600 transition shadow">进入工作区</a>
+        </div>
+    </nav>
+
+    <!-- 1. 首屏英雄区 (Hero Section) -->
+    <section class="relative min-h-screen flex flex-col items-center justify-center bg-gradient-to-b from-gray-50 to-white px-4 pt-20 pb-10">
+        <h1 class="text-4xl md:text-6xl font-extrabold text-center text-gray-900 tracking-tight mb-6">
+            别让复杂的统计报错，<br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">毁了你的毕业论文。</span>
+        </h1>
+        <p class="text-lg md:text-xl text-gray-500 text-center max-w-3xl mb-10 leading-relaxed">
+            专为社会科学、医学、经济学等研究打造的极客级统计流水线。拖拽上传脏数据，自动洗空值、转长表、做编码。<span class="font-bold text-gray-700">10 秒钟</span>，从杂乱问卷直接输出带事后检验的 APA 格式三线表与大白话解读报告。
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+            <a href="/app" class="px-8 py-4 bg-gray-900 text-white rounded-full font-bold hover:bg-blue-600 hover:scale-105 transition-all shadow-xl text-lg text-center">
+                🚀 免费 10 分析点数 / 进入工作区
+            </a>
+            <a href="#store-directory" class="px-8 py-4 bg-white text-gray-700 border border-gray-200 rounded-full font-bold hover:bg-gray-50 transition-all text-lg text-center">
+                🛒 获取卡密 (查看价格)
+            </a>
+        </div>
+
+        <!-- 首屏向下滑动引导 -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex flex-col items-center opacity-70 hover:opacity-100 transition cursor-pointer">
+            <span class="text-xs text-gray-400 font-medium tracking-widest mb-2 uppercase">向下滑动，查看演示</span>
+            <svg class="w-6 h-6 text-gray-400 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </div>
+    </section>
+
+    <!-- 2. 产品演示区 (Demo Section) -->
+    <section class="py-20 bg-white px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">你离满分论文，只差这 10 秒钟。</h2>
+        <div class="max-w-5xl mx-auto bg-gray-900 rounded-2xl shadow-2xl">
+            <div class="bg-gray-800 rounded-t-2xl px-4 py-3 flex items-center gap-2">
+                <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                <div class="w-3 h-3 rounded-full bg-green-500"></div>
+            </div>
+            <div class="aspect-video bg-gray-800 rounded-b-2xl flex items-center justify-center text-gray-500">
+                在此放置演示 GIF/截图 (预留 img 标签)
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. 信任护城河卡片 (Trust Features) -->
+    <section class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4 md:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                <!-- 卡片 1：纯净引擎 -->
+                <div class="flex flex-col p-10 bg-white rounded-3xl border border-gray-100 shadow-[0_2px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-all duration-300 transform hover:-translate-y-1">
+                    <svg class="w-12 h-12 text-blue-500 mb-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                    </svg>
+                    <h3 class="text-2xl font-bold tracking-tight text-gray-900 leading-snug mb-1">抛弃老旧的 SPSS。</h3>
+                    <h4 class="text-2xl font-bold tracking-tight text-blue-500 leading-snug mb-6">拥抱纯净 Python 引擎。</h4>
+                    <p class="text-gray-500 leading-relaxed flex-grow">SPSS 极易因杂乱中文报错罢工，R 语言环境配置让人崩溃。我们采用全球顶级的 Python 数据科学引擎，像全自动洗衣机一样，强悍且丝滑地洗净现实世界里的脏数据。</p>
+                </div>
+                
+                <!-- 卡片 2：本地计算 -->
+                <div class="flex flex-col p-10 bg-white rounded-3xl border border-gray-100 shadow-[0_2px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-all duration-300 transform hover:-translate-y-1">
+                    <svg class="w-12 h-12 text-green-600 mb-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                    </svg>
+                    <h3 class="text-2xl font-bold tracking-tight text-gray-900 leading-snug mb-1">拔掉网线也能算。</h3>
+                    <h4 class="text-2xl font-bold tracking-tight text-green-600 leading-snug mb-6">绝对的本地隐私安全。</h4>
+                    <p class="text-gray-500 leading-relaxed flex-grow">采用黑科技 WebAssembly，直接把微型计算机下载到浏览器。你的问卷和临床数据永远不会离开电脑半步。关掉网页，一切痕迹灰飞烟灭。</p>
+                </div>
+
+                <!-- 卡片 3：大白话解读 -->
+                <div class="flex flex-col p-10 bg-white rounded-3xl border border-gray-100 shadow-[0_2px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-all duration-300 transform hover:-translate-y-1">
+                    <svg class="w-12 h-12 text-purple-500 mb-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+                    </svg>
+                    <h3 class="text-2xl font-bold tracking-tight text-gray-900 leading-snug mb-1">告别冰冷的 p 值。</h3>
+                    <h4 class="text-2xl font-bold tracking-tight text-purple-500 leading-snug mb-6">大白话结果解读。</h4>
+                    <p class="text-gray-500 leading-relaxed flex-grow">不再看着满屏的天书发呆。系统自动生成地道的 APA 学术语境解析，并附带诸如“组1降幅最大，说明干预有效”的事后检验人话翻译，直接一键复制到 Word。</p>
+                </div>
+
+                <!-- 卡片 4：代码自主权 -->
+                <div class="flex flex-col p-10 bg-white rounded-3xl border border-gray-100 shadow-[0_2px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-all duration-300 transform hover:-translate-y-1">
+                    <svg class="w-12 h-12 text-orange-500 mb-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+                    </svg>
+                    <h3 class="text-2xl font-bold tracking-tight text-gray-900 leading-snug mb-1">你的统计代码，你做主。</h3>
+                    <h4 class="text-2xl font-bold tracking-tight text-orange-500 leading-snug mb-6">不仅能帮你写，还能帮你带走。</h4>
+                    <p class="text-gray-500 leading-relaxed flex-grow">你可以随时导出 AI 生成的源码在本地运行；也能把导师给的旧脚本扔进来，直接享受我们预配置好的 Python 统计环境。彻底告别复杂的本地环境安装，让学术研究回归逻辑本身。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 导购与套餐区 (Store Directory) -->
+    <section id="store-directory" class="bg-gray-900 py-24 text-white">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 max-w-7xl mx-auto px-4">
+            <!-- 左栏 (渠道引流) -->
+            <div>
+                <h2 class="text-3xl font-bold mb-8">多渠道极速获取额度</h2>
+                <div class="space-y-4">
+                    <div class="bg-gray-800 p-6 rounded-xl">
+                        <h3 class="text-xl font-bold mb-2">淘宝店铺</h3>
+                        <p class="text-gray-400 mb-4">在淘宝搜索店铺名称，24小时自动发货。</p>
+                        <p>搜索词：<span class="select-all bg-gray-700 text-blue-400 px-2 py-1 rounded font-mono">AI统计助教官方店</span></p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-xl">
+                        <h3 class="text-xl font-bold mb-2">闲鱼小法庭</h3>
+                        <p class="text-gray-400 mb-4">闲鱼搜索用户，私聊获取专属优惠。</p>
+                        <p>搜索词：<span class="select-all bg-gray-700 text-blue-400 px-2 py-1 rounded font-mono">统计小助手2026</span></p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-xl">
+                        <h3 class="text-xl font-bold mb-2">小红书薯店</h3>
+                        <p class="text-gray-400 mb-4">关注小红书官方账号，获取最新教程与折扣。</p>
+                        <p>搜索词：<span class="select-all bg-gray-700 text-blue-400 px-2 py-1 rounded font-mono">AI统计助教</span></p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 右栏 (套餐比价) -->
+            <div>
+                <h2 class="text-3xl font-bold mb-8">选择适合你的套餐</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-10 sm:mt-0">
+                    <!-- 套餐 A -->
+                    <div class="bg-white border border-gray-200 text-gray-800 p-8 rounded-xl flex flex-col">
+                        <h3 class="text-xl font-bold">期末冲刺包</h3>
+                        <div class="text-4xl font-extrabold mt-4 mb-2">￥9.9</div>
+                        <p class="text-sm text-gray-500 mb-4">包含 60 分析点数</p>
+                        <span class="inline-block px-3 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-full mb-6 w-fit">期末单次作业 / 小课题应急</span>
+                        <hr class="border-gray-200 mb-6">
+                        <ul class="space-y-3 flex-grow text-sm">
+                            <li><svg class="w-5 h-5 text-green-500 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> 包含 60 分析点数，全功能解锁</li>
+                            <li><svg class="w-5 h-5 text-green-500 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> 足够跑完一篇标准期末小论文</li>
+                            <li class="flex items-start mt-4 pt-4 border-t border-gray-100">
+                                <svg class="w-5 h-5 text-blue-500 mr-3 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                                <span class="text-sm text-gray-600 leading-snug"><strong class="text-gray-900 font-bold">带走分析源码：</strong>一键生成 .py 文件，作为专业作业附件提交。</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 套餐 B -->
+                    <div class="bg-gray-900 text-white border-2 border-blue-500 relative transform hover:-translate-y-1 transition shadow-2xl p-8 rounded-xl flex flex-col mt-6 sm:mt-0">
+                        <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 px-4 py-1 bg-gradient-to-r from-red-500 to-orange-500 text-white text-xs font-bold rounded-full uppercase tracking-wider shadow-md whitespace-nowrap">🔥 超高性价比</div>
+                        <h3 class="text-xl font-bold">毕业通行证</h3>
+                        <div class="text-4xl font-extrabold mt-4 mb-2">￥19.9</div>
+                        <p class="text-sm text-gray-400 mb-4">包含 200 分析点数 (3.3倍额度！)</p>
+                        <span class="inline-block px-3 py-1 bg-blue-900/50 text-blue-200 text-xs font-semibold rounded-full mb-6 border border-blue-800 w-fit">毕业论文 / 核心期刊 / 导师疯狂改稿</span>
+                        <hr class="border-gray-700 mb-6">
+                        <ul class="space-y-4 flex-grow text-sm">
+                            <li><svg class="w-5 h-5 text-blue-400 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> 包含 9.9 元包的所有硬核功能</li>
+                            <li class="bg-gray-800/50 rounded-lg p-4 mt-4 border border-gray-700/50">
+                                <div class="flex items-start mb-3">
+                                    <svg class="w-5 h-5 text-yellow-400 mr-3 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                                    <span class="text-sm text-gray-300 leading-snug"><strong class="text-white font-bold">点数暴增：</strong>含 200 点，从容应对导师反复改稿要求。</span>
+                                </div>
+                                <div class="flex items-start">
+                                    <svg class="w-5 h-5 text-green-400 mr-3 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                                    <span class="text-sm text-gray-300 leading-snug"><strong class="text-white font-bold">代码无限迭代：</strong>载入脚本重跑增量分析，极大提升重跑效率。</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 使用引导横幅 (Banner) -->
+        <div class="px-4">
+            <div class="mt-20 max-w-6xl mx-auto bg-gray-800/50 backdrop-blur border border-gray-700/50 rounded-2xl p-8 lg:p-10 relative overflow-hidden">
+                <!-- 发光渐变圈 -->
+                <div class="bg-blue-500/10 blur-3xl w-64 h-64 absolute -top-10 -left-10 pointer-events-none"></div>
+                
+                <h3 class="text-2xl font-bold text-white text-center mb-10 relative z-10">💡 拿到卡密后怎么用？极速三步，开启满分论文。</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative z-10">
+                    <!-- 虚线连接 (仅大屏) -->
+                    <div class="hidden md:block absolute top-5 left-[16.66%] w-[66.66%] h-[1px] border-t border-dashed border-gray-600"></div>
+                    
+                    <!-- 步骤 1 -->
+                    <div class="relative">
+                        <div class="w-10 h-10 rounded-full bg-gray-700 text-blue-400 flex items-center justify-center font-bold text-lg mb-4 mx-auto md:mx-0 relative z-10">1</div>
+                        <h4 class="text-white font-semibold text-lg mb-2 text-center md:text-left">获取凭证</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed text-center md:text-left">在上述官方渠道下单，自动获取 16 位专属卡密。</p>
+                    </div>
+                    
+                    <!-- 步骤 2 -->
+                    <div class="relative">
+                        <div class="w-10 h-10 rounded-full bg-gray-700 text-blue-400 flex items-center justify-center font-bold text-lg mb-4 mx-auto md:mx-0 relative z-10">2</div>
+                        <h4 class="text-white font-semibold text-lg mb-2 text-center md:text-left">进入车间</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed text-center md:text-left">点击本页任意 [进入工作区] 按钮，直达纯净分析界面。</p>
+                    </div>
+                    
+                    <!-- 步骤 3 -->
+                    <div class="relative">
+                        <div class="w-10 h-10 rounded-full bg-gray-700 text-blue-400 flex items-center justify-center font-bold text-lg mb-4 mx-auto md:mx-0 relative z-10">3</div>
+                        <h4 class="text-white font-semibold text-lg mb-2 text-center md:text-left">兑换核销</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed text-center md:text-left">在工作区快速注册/登录，输入卡密，额度瞬间到账即可开跑。</p>
+                    </div>
+                </div>
+                
+                <div class="mt-12 text-center relative z-10">
+                    <a href="/app" class="inline-block px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-bold rounded-full hover:scale-105 hover:shadow-[0_0_30px_rgba(37,99,235,0.5)] transition-all duration-300 text-lg">🚀 我已拿到卡密，立即进入工作区兑换</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 py-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 text-center text-gray-500 text-sm">
+            &copy; 2026 AI 统计助教. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
